@@ -73,6 +73,7 @@ public class Week3 {
         if (e == 6)
             System.out.println("Saturday");
 
+        input.close();
 
     }
 

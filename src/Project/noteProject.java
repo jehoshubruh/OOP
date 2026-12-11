@@ -4,77 +4,11 @@ import java.util.Scanner;
 
 public class noteProject {
 
-    public static class note {
-
-        String title, type;
-
-        String details(){
-
-            return "";
-
-        }
-
-    }
-
-    public static class normalNote extends note{
-
-        normalNote(String title){
-
-            this.title = title;
-
-        }
-
-    }
-
-    public static class largeNote extends note {
-
-        String desc;
-
-        largeNote(String title, String desc){
-
-            this.title = title;
-            this.desc = desc;
-            this.type = "[+]";
-
-        }
-
-        String details(){
-
-            return "\n  > " + desc;
-
-        }
-
-    }
-
-    public static class reminder extends note {
-
-        String deadline;
-
-        reminder(String title, String deadline){
-
-            this.title = title;
-            this.deadline = deadline;
-            this.type = "[!]";
-
-        }
-
-        String details(){
-
-            return " [" + deadline + "]";
-
-        }
-
-    }
-
-
-
     public static void err() {
 
         System.out.print("Invalid input, try again!\n");
 
     }
-
-
 
     public static void allnotes(ArrayList<note> n) {
 
@@ -85,8 +19,6 @@ public class noteProject {
         }
 
     }
-
-
 
     public static void add(Scanner in, ArrayList<note> n) {
 
@@ -143,8 +75,6 @@ public class noteProject {
 
     }
 
-
-
     public static void rem(Scanner in, ArrayList<note> n) {
 
         int r;
@@ -162,8 +92,6 @@ public class noteProject {
         n.remove(r - 1);
 
     }
-
-
 
     public static void menu(Scanner in, ArrayList<note> n) {
 
