@@ -4,17 +4,13 @@ public class largeNote extends note {
 
     private String desc;
 
-    largeNote(String title, String desc){
-
-        this.title = title;
+    largeNote(String title, String desc) {
+        super(title);
         this.desc = desc;
-
     }
 
-    String details(){
-
+    @Override
+    public String details() {
         return "\n  > " + desc;
-
     }
-
 }

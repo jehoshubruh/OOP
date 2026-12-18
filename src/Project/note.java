@@ -4,22 +4,15 @@ public class note {
 
     private String title;
 
-    note(String title){
-
+    note(String title) {
         this.title = title;
-
     }
 
-    String details(){
-
-        return "";
-
-    }
-
-    public getTitle(){
-
+    public String getTitle() {
         return title;
-
     }
 
+    public String details() {
+        return "";
+    }
 }

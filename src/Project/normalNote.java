@@ -1,11 +1,8 @@
 package Project;
 
-public class normalNote extends note{
+public class normalNote extends note {
 
-    normalNote(String title){
-
-        this.title = title;
-
+    normalNote(String title) {
+        super(title);
     }
-
 }

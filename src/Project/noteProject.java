@@ -13,8 +13,8 @@ public class noteProject {
     public static void allnotes(ArrayList<note> n) {
 
         for (int i = 0; i < n.size(); i++) {
-
-            System.out.print((i + 1) + ". " + n.get(i).title + n.get(i).details() + "\n");
+            
+            System.out.print((i + 1) + ". " + n.get(i).getTitle() + n.get(i).details() + "\n");
 
         }
 
@@ -31,8 +31,20 @@ public class noteProject {
                         +"3. Reminder\n"
                         +"0. Exit\n\n");
 
-        System.out.print("Choice: "); c = in.nextInt();
-        in.nextLine();
+        System.out.print("Choice: ");
+        
+        try {
+
+            c = in.nextInt();
+            in.nextLine();
+
+        } catch (java.util.InputMismatchException e) {
+
+            in.nextLine();
+            err();
+            return;
+
+        }
 
         switch (c){
 
@@ -79,8 +91,20 @@ public class noteProject {
 
         int r;
 
-        System.out.print("Remove note (enter number): "); r = in.nextInt();
-        in.nextLine();
+        System.out.print("Remove note (enter number): ");
+
+        try {
+
+            r = in.nextInt();
+            in.nextLine();
+
+        } catch (java.util.InputMismatchException e) {
+
+            in.nextLine();
+            err();
+            return;
+
+        }
 
         if (r < 1 || r > n.size()) {
 
@@ -113,9 +137,19 @@ public class noteProject {
                             +"0. Exit\n\n");
 
             System.out.print("Choice: ");
-            c = in.nextInt();
 
-            in.nextLine();
+            try {
+
+                c = in.nextInt();
+                in.nextLine();
+
+            } catch (java.util.InputMismatchException e) {
+
+                in.nextLine();
+                err();
+                continue;
+
+            }
 
             switch (c) {
 
